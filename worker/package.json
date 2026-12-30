@@ -1,0 +1,25 @@
+{
+  "name": "@videosaas/worker",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node src/worker.mjs",
+    "self-test": "node src/self-test.mjs",
+    "test:motion-blur": "node test/motion-blur.mjs",
+    "test:plates-phase5": "node test/plates-phase5.mjs",
+    "test:resilience": "node test/control-resilience.mjs && node test/process-safety.mjs && node test/storage-resilience.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1147.0",
+    "gsap": "3.14.2",
+    "hyperframes": "0.8.111",
+    "onnxruntime-node": "1.31.1",
+    "playwright-core": "1.63.0",
+    "puppeteer-core": "24.10.0",
+    "sharp": "^0.35.5"
+  }
+}

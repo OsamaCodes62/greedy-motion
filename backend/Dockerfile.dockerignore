@@ -1,0 +1,27 @@
+**
+!package.json
+!package-lock.json
+!backend/
+!backend/**
+!frontend/
+!frontend/package.json
+!packages/
+!packages/contracts/
+!packages/contracts/**
+# The plate engine (styles + scene bundler); its tests and fixtures stay out of the image.
+!packages/plate-engine/
+!packages/plate-engine/**
+packages/plate-engine/test
+packages/plate-engine/node_modules
+!worker/
+!worker/templates/
+!worker/templates/**
+!worker/themes/
+!worker/themes/**
+!worker/fonts/
+!worker/fonts/**
+**/node_modules
+**/.env*
+**/.DS_Store
+**/__pycache__
+backend/test
