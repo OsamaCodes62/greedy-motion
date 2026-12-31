@@ -2,9 +2,13 @@
 
 **Portfolio project by [Osama Ehsaan](https://github.com/OsamaCodes62), 2026.** An AI video tool that turns a written brief, product screenshots and a brand kit into an editable storyboard, a live browser preview and a finished MP4.
 
-I designed and built the whole system: the web app, the API, the AI pipeline, the render workers and the cloud setup. This repository is a snapshot of the code for portfolio review. The [project website](https://www.greedymotion.com) is still online, but I have shut down the backend, so creating videos there no longer works. The screenshots below show the working app.
+I designed and built the whole system: the web app, the API, the AI pipeline, the render workers and the cloud setup. This repository is a snapshot of the code for portfolio review. The [project website](https://www.greedymotion.com) is still online, but I have shut down the backend, so creating videos there no longer works. The demo and screenshots below show the working app.
 
-![Finished film playing in Greedy Motion](docs/portfolio/5-film.jpg)
+## Watch the demo
+
+**[▶ Watch the 2-minute demo](docs/portfolio/greedy-motion-demo.mp4)** to see one video made from start to finish: idea, script, storyboard, scene edits, animation, subtitles and the final film. It also shows the render workers running on AWS. I cut the waiting time and sped up the typing.
+
+[![Finished film playing in Greedy Motion. Click to watch the demo.](docs/portfolio/5-film.jpg)](docs/portfolio/greedy-motion-demo.mp4)
 
 ## From idea to film
 
