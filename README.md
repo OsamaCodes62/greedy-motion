@@ -6,9 +6,11 @@ I designed and built the whole system: the web app, the API, the AI pipeline, th
 
 ## Watch the demo
 
-**[▶ Watch the 2-minute demo](docs/portfolio/greedy-motion-demo.mp4)** to see one video made from start to finish: idea, script, storyboard, scene edits, animation, subtitles and the final film. It also shows the render workers running on AWS. I cut the waiting time and sped up the typing.
+One video made from start to finish in two minutes: idea, script, storyboard, scene edits, animation, subtitles and the final film. It also shows the render workers running on AWS. I cut the waiting time and sped up the typing.
 
-[![Finished film playing in Greedy Motion. Click to watch the demo.](docs/portfolio/5-film.jpg)](docs/portfolio/greedy-motion-demo.mp4)
+https://github.com/user-attachments/assets/8684bc30-6896-4942-9e73-ab9c3bd1be37
+
+![Finished film playing in Greedy Motion](docs/portfolio/5-film.jpg)
 
 ## From idea to film
 
